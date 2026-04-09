@@ -1,0 +1,312 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}}
+{\*\generator Riched20 10.0.22621}\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\f0\fs22\lang9 import \{ Phone, MessageSquare, ShieldCheck, Wrench, Flame, Star, CheckCircle, Clock, MapPin, ChevronRight, Facebook, Instagram, Twitter \} from "lucide-react";\par
+import \{ Button \} from "@/components/ui/button";\par
+import \{ Card, CardContent \} from "@/components/ui/card";\par
+import \{ ChatWidget \} from "@/components/ChatWidget";\par
+\par
+export default function Index() \{\par
+  return (\par
+    <div className="min-h-screen bg-background font-sans selection:bg-accent selection:text-white">\par
+      \{/* Top Bar */\}\par
+      <div className="bg-primary text-primary-foreground py-2 px-4 text-sm hidden md:block">\par
+        <div className="max-w-6xl mx-auto flex justify-between items-center">\par
+          <div className="flex items-center gap-6">\par
+            <span className="flex items-center gap-2"><MapPin className="w-4 h-4 text-accent" /> Salford & Surrounding Areas</span>\par
+            <span className="flex items-center gap-2"><Clock className="w-4 h-4 text-accent" /> 24/7 Emergency Call-Outs</span>\par
+          </div>\par
+          <div className="flex items-center gap-2 font-medium">\par
+            <Star className="w-4 h-4 text-yellow-400 fill-yellow-400" />\par
+            <span>5/5 Average Rating</span>\par
+          </div>\par
+        </div>\par
+      </div>\par
+\par
+      \{/* Navigation */\}\par
+      <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-border shadow-sm">\par
+        <div className="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">\par
+          <div className="flex items-center gap-2">\par
+            <div className="bg-accent p-2 rounded-lg">\par
+              <Flame className="w-6 h-6 text-white" />\par
+            </div>\par
+            <div>\par
+              <h1 className="font-extrabold text-xl leading-none text-primary tracking-tight">GAS & HEAT</h1>\par
+              <span className="text-xs font-bold text-muted-foreground uppercase tracking-wider">Solutions Ltd</span>\par
+            </div>\par
+          </div>\par
+          <div className="flex items-center gap-4">\par
+            <div className="hidden md:flex flex-col items-end mr-4">\par
+              <span className="text-xs font-bold text-muted-foreground uppercase">Need help now?</span>\par
+              <a href="tel:+447800657448" className="text-lg font-extrabold text-primary hover:text-accent transition-colors">\par
+                +44 7800 657448\par
+              </a>\par
+            </div>\par
+            <Button size="lg" className="bg-accent hover:bg-accent/90 text-white font-bold rounded-full shadow-md hover:shadow-lg transition-all hidden sm:flex" asChild>\par
+              <a href="tel:+447800657448">\par
+                <Phone className="w-4 h-4 mr-2" />\par
+                Call Now\par
+              </a>\par
+            </Button>\par
+          </div>\par
+        </div>\par
+      </header>\par
+\par
+      \{/* Hero Section */\}\par
+      <section className="relative pt-16 pb-24 md:pt-24 md:pb-32 overflow-hidden">\par
+        \{/* Background Image with Overlay */\}\par
+        <div className="absolute inset-0 z-0">\par
+          <img \par
+            src="https://vibe.filesafe.space/1775661450138513201/assets/bfd9d08f-f66a-42c5-ac42-7e26bc1ed77e.png" \par
+            alt="Professional heating engineer" \par
+            className="w-full h-full object-cover object-center"\par
+          />\par
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/80 to-transparent"></div>\par
+          <div className="absolute inset-0 bg-black/40"></div>\par
+        </div>\par
+\par
+        <div className="max-w-6xl mx-auto px-4 relative z-10">\par
+          <div className="max-w-2xl">\par
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-sm font-medium mb-6 backdrop-blur-md">\par
+              <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>\par
+              Emergency Engineers Available Now in Salford\par
+            </div>\par
+            <h2 className="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6 [text-shadow:_0_2px_10px_rgba(0,0,0,0.5)]">\par
+              Stay warm with reliable, Gas Safe boiler repair and installation.\par
+            </h2>\par
+            <p className="text-lg md:text-xl text-white/90 mb-8 font-medium leading-relaxed max-w-xl [text-shadow:_0_1px_5px_rgba(0,0,0,0.5)]">\par
+              Competitive pricing without compromising on quality. Fully registered Gas Safe engineers ready to fix your heating today.\par
+            </p>\par
+            \par
+            <div className="flex flex-col sm:flex-row gap-4">\par
+              <Button size="lg" className="bg-accent hover:bg-accent/90 text-white font-bold text-lg h-14 px-8 rounded-full shadow-xl hover:-translate-y-1 transition-all" asChild>\par
+                <a href="tel:+447800657448">\par
+                  <Phone className="w-5 h-5 mr-2" />\par
+                  Call +44 7800 657448\par
+                </a>\par
+              </Button>\par
+              <Button size="lg" variant="outline" className="bg-white/10 hover:bg-white/20 text-white border-white/30 font-bold text-lg h-14 px-8 rounded-full backdrop-blur-md transition-all" asChild>\par
+                <a href="sms:+447800657448">\par
+                  <MessageSquare className="w-5 h-5 mr-2" />\par
+                  Text Us For A Quote\par
+                </a>\par
+              </Button>\par
+            </div>\par
+            \par
+            <div className="mt-8 flex items-center gap-4 text-white/80 text-sm font-medium">\par
+              <div className="flex items-center gap-1">\par
+                <CheckCircle className="w-4 h-4 text-accent" /> No Call-Out Fee\par
+              </div>\par
+              <div className="flex items-center gap-1">\par
+                <CheckCircle className="w-4 h-4 text-accent" /> Upfront Pricing\par
+              </div>\par
+            </div>\par
+          </div>\par
+        </div>\par
+      </section>\par
+\par
+      \{/* Trust Banner */\}\par
+      <section className="bg-white border-b border-border relative z-20 -mt-6 mx-4 md:mx-auto max-w-5xl rounded-xl shadow-lg">\par
+        <div className="py-6 px-8 flex flex-col md:flex-row items-center justify-between gap-6 md:gap-12 text-center md:text-left">\par
+          <div className="flex items-center gap-4">\par
+            <div className="bg-yellow-100 p-3 rounded-full">\par
+              <Star className="w-8 h-8 text-yellow-500 fill-yellow-500" />\par
+            </div>\par
+            <div>\par
+              <div className="font-extrabold text-xl text-primary">5/5 Average Rating</div>\par
+              <div className="text-sm text-muted-foreground font-medium">Based on 150+ local reviews</div>\par
+            </div>\par
+          </div>\par
+          <div className="w-px h-12 bg-border hidden md:block"></div>\par
+          <div className="flex items-center gap-4">\par
+            <div className="bg-blue-100 p-3 rounded-full">\par
+              <ShieldCheck className="w-8 h-8 text-blue-600" />\par
+            </div>\par
+            <div>\par
+              <div className="font-extrabold text-xl text-primary">Gas Safe Registered</div>\par
+              <div className="text-sm text-muted-foreground font-medium">Reg No: 987654</div>\par
+            </div>\par
+          </div>\par
+          <div className="w-px h-12 bg-border hidden md:block"></div>\par
+          <div className="flex items-center gap-4">\par
+            <div className="bg-green-100 p-3 rounded-full">\par
+              <CheckCircle className="w-8 h-8 text-green-600" />\par
+            </div>\par
+            <div>\par
+              <div className="font-extrabold text-xl text-primary">Verified Tradesmen</div>\par
+              <div className="text-sm text-muted-foreground font-medium">Highly rated on MyBuilder</div>\par
+            </div>\par
+          </div>\par
+        </div>\par
+      </section>\par
+\par
+      \{/* Core Services */\}\par
+      <section className="py-24 bg-muted/30">\par
+        <div className="max-w-6xl mx-auto px-4">\par
+          <div className="text-center max-w-2xl mx-auto mb-16">\par
+            <h3 className="text-accent font-bold tracking-wider uppercase mb-3 text-sm">Our Services</h3>\par
+            <h2 className="text-3xl md:text-4xl font-extrabold text-primary mb-4">Expert Heating Solutions in Salford</h2>\par
+            <p className="text-lg text-muted-foreground">We never compromise on quality. Get premium service at competitive local rates.</p>\par
+          </div>\par
+\par
+          <div className="grid md:grid-cols-3 gap-8">\par
+            \{/* Service 1 */\}\par
+            <Card className="border-none shadow-md hover:shadow-xl transition-all duration-300 group overflow-hidden">\par
+              <div className="h-2 bg-accent w-0 group-hover:w-full transition-all duration-500"></div>\par
+              <CardContent className="p-8">\par
+                <div className="w-14 h-14 bg-primary/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-accent/10 transition-colors">\par
+                  <Flame className="w-7 h-7 text-primary group-hover:text-accent transition-colors" />\par
+                </div>\par
+                <h3 className="text-2xl font-bold text-primary mb-3">Boiler Installation</h3>\par
+                <p className="text-muted-foreground mb-6 leading-relaxed">\par
+                  A-Rated Boilers. Expertly Fitted. Upgrade to a modern, energy-efficient system that saves you money on bills. Up to 10-year warranties available.\par
+                </p>\par
+                <a href="tel:+447800657448" className="inline-flex items-center font-bold text-accent hover:text-accent/80 transition-colors">\par
+                  Get an Install Quote <ChevronRight className="w-4 h-4 ml-1" />\par
+                </a>\par
+              </CardContent>\par
+            </Card>\par
+\par
+            \{/* Service 2 */\}\par
+            <Card className="border-none shadow-md hover:shadow-xl transition-all duration-300 group overflow-hidden">\par
+              <div className="h-2 bg-accent w-0 group-hover:w-full transition-all duration-500"></div>\par
+              <CardContent className="p-8">\par
+                <div className="w-14 h-14 bg-primary/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-accent/10 transition-colors">\par
+                  <Wrench className="w-7 h-7 text-primary group-hover:text-accent transition-colors" />\par
+                </div>\par
+                <h3 className="text-2xl font-bold text-primary mb-3">Emergency Repair</h3>\par
+                <p className="text-muted-foreground mb-6 leading-relaxed">\par
+                  Emergency Fixes. Fast Response. If your boiler breaks down, we're on call to diagnose and repair the issue quickly so you're not left in the cold.\par
+                </p>\par
+                <a href="tel:+447800657448" className="inline-flex items-center font-bold text-accent hover:text-accent/80 transition-colors">\par
+                  Book a Repair <ChevronRight className="w-4 h-4 ml-1" />\par
+                </a>\par
+              </CardContent>\par
+            </Card>\par
+\par
+            \{/* Service 3 */\}\par
+            <Card className="border-none shadow-md hover:shadow-xl transition-all duration-300 group overflow-hidden">\par
+              <div className="h-2 bg-accent w-0 group-hover:w-full transition-all duration-500"></div>\par
+              <CardContent className="p-8">\par
+                <div className="w-14 h-14 bg-primary/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-accent/10 transition-colors">\par
+                  <ShieldCheck className="w-7 h-7 text-primary group-hover:text-accent transition-colors" />\par
+                </div>\par
+                <h3 className="text-2xl font-bold text-primary mb-3">Annual Maintenance</h3>\par
+                <p className="text-muted-foreground mb-6 leading-relaxed">\par
+                  Prevent Breakdowns. Extend Boiler Life. Keep your manufacturer warranty valid and ensure your system runs safely and efficiently all year round.\par
+                </p>\par
+                <a href="tel:+447800657448" className="inline-flex items-center font-bold text-accent hover:text-accent/80 transition-colors">\par
+                  Schedule Service <ChevronRight className="w-4 h-4 ml-1" />\par
+                </a>\par
+              </CardContent>\par
+            </Card>\par
+          </div>\par
+        </div>\par
+      </section>\par
+\par
+      \{/* Real Proof / Portfolio */\}\par
+      <section className="py-24 bg-white">\par
+        <div className="max-w-6xl mx-auto px-4">\par
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">\par
+            <div className="max-w-2xl">\par
+              <h3 className="text-accent font-bold tracking-wider uppercase mb-3 text-sm">Real Proof</h3>\par
+              <h2 className="text-3xl md:text-4xl font-extrabold text-primary mb-4">Real Work. Real Results.</h2>\par
+              <p className="text-lg text-muted-foreground">\par
+                We're hands-on, real tradesmen. See our latest neat pipework and professional boiler installations across Salford.\par
+              </p>\par
+            </div>\par
+            <Button className="bg-primary hover:bg-primary/90 text-white font-bold shrink-0" asChild>\par
+               <a href="tel:+447800657448">Call For A Quote</a>\par
+            </Button>\par
+          </div>\par
+\par
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">\par
+            <div className="group overflow-hidden rounded-2xl shadow-md">\par
+              <img \par
+                src="https://vibe.filesafe.space/1775661450138513201/assets/c93f61a3-8544-4fb9-8b22-3310a15808c1.png" \par
+                alt="Neat copper pipework" \par
+                className="w-full h-[300px] object-cover group-hover:scale-105 transition-transform duration-500"\par
+              />\par
+            </div>\par
+            <div className="group overflow-hidden rounded-2xl shadow-md">\par
+              <img \par
+                src="https://vibe.filesafe.space/1775661450138513201/assets/767f810c-14a5-42c2-8334-e45ed82f5af3.png" \par
+                alt="Modern boiler installation" \par
+                className="w-full h-[300px] object-cover group-hover:scale-105 transition-transform duration-500"\par
+              />\par
+            </div>\par
+            <div className="group overflow-hidden rounded-2xl shadow-md">\par
+              <img \par
+                src="https://vibe.filesafe.space/1775661450138513201/assets/a8b32c2a-d466-4484-9171-2d28ce2cdbe1.png" \par
+                alt="Engineer adjusting radiator valve" \par
+                className="w-full h-[300px] object-cover group-hover:scale-105 transition-transform duration-500"\par
+              />\par
+            </div>\par
+          </div>\par
+        </div>\par
+      </section>\par
+\par
+      \{/* CTA Section */\}\par
+      <section className="bg-primary py-20 relative overflow-hidden">\par
+        <div className="absolute top-0 right-0 w-64 h-64 bg-accent/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>\par
+        <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>\par
+        \par
+        <div className="max-w-4xl mx-auto px-4 text-center relative z-10">\par
+          <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-6">Need a Heating Engineer Today?</h2>\par
+          <p className="text-xl text-primary-foreground/80 mb-10 max-w-2xl mx-auto">\par
+            Don't wait around in the cold. Call our local Salford team now for a fast response and a competitive quote.\par
+          </p>\par
+          <div className="flex flex-col sm:flex-row justify-center gap-4">\par
+            <Button size="lg" className="bg-accent hover:bg-accent/90 text-white font-bold text-lg h-14 px-8 rounded-full shadow-xl" asChild>\par
+              <a href="tel:+447800657448">\par
+                <Phone className="w-5 h-5 mr-2" />\par
+                +44 7800 657448\par
+              </a>\par
+            </Button>\par
+            <Button size="lg" variant="outline" className="bg-transparent hover:bg-white/10 text-white border-white/30 font-bold text-lg h-14 px-8 rounded-full" asChild>\par
+              <a href="sms:+447800657448">\par
+                Text Us Instead\par
+              </a>\par
+            </Button>\par
+          </div>\par
+        </div>\par
+      </section>\par
+\par
+      \{/* Footer */\}\par
+      <footer className="bg-[#0f172a] py-12 text-slate-400 text-sm">\par
+        <div className="max-w-6xl mx-auto px-4">\par
+          <div className="grid md:grid-cols-3 gap-8 items-center md:items-start mb-8 text-center md:text-left">\par
+            <div>\par
+              <div className="flex items-center justify-center md:justify-start gap-2 mb-4">\par
+                <Flame className="w-6 h-6 text-accent" />\par
+                <span className="font-extrabold text-xl text-white">GAS & HEAT</span>\par
+              </div>\par
+              <p className="mb-4 max-w-xs mx-auto md:mx-0">Salford's trusted heating engineers. Fast, reliable, and Gas Safe registered.</p>\par
+            </div>\par
+            <div className="flex flex-col items-center md:items-start gap-2">\par
+              <h4 className="text-white font-bold mb-2">Contact Us</h4>\par
+              <a href="tel:+447800657448" className="hover:text-white transition-colors flex items-center gap-2"><Phone className="w-4 h-4" /> +44 7800 657448</a>\par
+              <a href="sms:+447800657448" className="hover:text-white transition-colors flex items-center gap-2"><MessageSquare className="w-4 h-4" /> +44 7800 657448</a>\par
+              <span className="flex items-center gap-2"><MapPin className="w-4 h-4" /> Salford, Greater Manchester</span>\par
+            </div>\par
+            <div className="flex flex-col items-center md:items-start gap-2">\par
+              <h4 className="text-white font-bold mb-2">Follow Us</h4>\par
+              <div className="flex gap-4 mt-2">\par
+                <a href="#" className="bg-slate-800 p-2 rounded-full hover:bg-accent hover:text-white transition-all" aria-label="Facebook"><Facebook className="w-5 h-5" /></a>\par
+                <a href="#" className="bg-slate-800 p-2 rounded-full hover:bg-accent hover:text-white transition-all" aria-label="Instagram"><Instagram className="w-5 h-5" /></a>\par
+                <a href="#" className="bg-slate-800 p-2 rounded-full hover:bg-accent hover:text-white transition-all" aria-label="Twitter"><Twitter className="w-5 h-5" /></a>\par
+              </div>\par
+            </div>\par
+          </div>\par
+          <div className="border-t border-slate-800 pt-8 text-center flex justify-center items-center">\par
+            <p>&copy; \{new Date().getFullYear()\} Gas & Heat Solutions Ltd. All rights reserved.</p>\par
+          </div>\par
+        </div>\par
+      </footer>\par
+\par
+      \{/* Smart AI Chat Widget */\}\par
+      <ChatWidget />\par
+    </div>\par
+  );\par
+\}\par
+}
+ 
